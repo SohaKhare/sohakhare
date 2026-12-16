@@ -1,79 +1,40 @@
-<h1 align="center">Hi, I'm Soha Khare </h1>
-
 <p align="center">
-  AI/ML Enthusiast • Full Stack Developer • Computer Engineering Student
+  <img src="assets/banner.svg" alt="Soha Khare — AI/ML and full-stack developer" width="100%" />
 </p>
 
 <p align="center">
-  Building intelligent systems and scalable applications that solve real-world problems.
+  <a href="https://sohakhare.xyz"><img src="https://img.shields.io/badge/portfolio-sohakhare.xyz-cba6f7?style=flat-square&labelColor=11111b" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/soha-khare"><img src="https://img.shields.io/badge/linkedin-soha--khare-89b4fa?style=flat-square&labelColor=11111b" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/open%20to-collabs%20%C2%B7%20hackathons%20%C2%B7%20AI%2FML%20roles-a6e3a1?style=flat-square&labelColor=11111b" alt="Open to collaborations" />
 </p>
 
----
+> Building intelligent systems and scalable applications that solve real-world problems.
 
-## 💫 About Me
+## Focus
 
-🎓 Third-Year B.Tech Computer Engineering Student
+| | |
+|:--|:--|
+| **Now** | Statistical learning, RAG systems, agentic AI |
+| **Build** | End-to-end web apps, from data model to UI |
+| **Study** | Third-year B.Tech, Computer Engineering |
 
-🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Science
+## Toolbox
 
-💻 Full Stack Developer with experience building end-to-end web applications
+| | |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/-Python-cba6f7?style=flat-square&labelColor=11111b) ![C++](https://img.shields.io/badge/-C++-f5c2e7?style=flat-square&labelColor=11111b) ![JavaScript](https://img.shields.io/badge/-JavaScript-f9e2af?style=flat-square&labelColor=11111b) ![TypeScript](https://img.shields.io/badge/-TypeScript-89b4fa?style=flat-square&labelColor=11111b) |
+| **Frontend** | ![React](https://img.shields.io/badge/-React-94e2d5?style=flat-square&labelColor=11111b) ![Next.js](https://img.shields.io/badge/-Next.js-bac2de?style=flat-square&labelColor=11111b) ![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-89dceb?style=flat-square&labelColor=11111b) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/-Node.js-a6e3a1?style=flat-square&labelColor=11111b) ![Express](https://img.shields.io/badge/-Express-f2cdcd?style=flat-square&labelColor=11111b) ![FastAPI](https://img.shields.io/badge/-FastAPI-94e2d5?style=flat-square&labelColor=11111b) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-89b4fa?style=flat-square&labelColor=11111b) ![MongoDB](https://img.shields.io/badge/-MongoDB-a6e3a1?style=flat-square&labelColor=11111b) |
+| **AI / ML** | ![scikit-learn](https://img.shields.io/badge/-scikit--learn-fab387?style=flat-square&labelColor=11111b) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-fab387?style=flat-square&labelColor=11111b) ![XGBoost](https://img.shields.io/badge/-XGBoost-a6e3a1?style=flat-square&labelColor=11111b) ![Pandas](https://img.shields.io/badge/-Pandas-cba6f7?style=flat-square&labelColor=11111b) ![NumPy](https://img.shields.io/badge/-NumPy-89b4fa?style=flat-square&labelColor=11111b) |
 
-📚 Currently exploring Statistical Learning, RAG Systems, and Agentic AI
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-CBA6F7?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-F5C2E7?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F9E2AF?style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-89B4FA?style=for-the-badge)
-
-### Frontend
-![React](https://img.shields.io/badge/React-94E2D5?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-BAC2DE?style=for-the-badge)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-89DCEB?style=for-the-badge)
-
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-A6E3A1?style=for-the-badge)
-![Express](https://img.shields.io/badge/Express-F2CDCD?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-A6E3A1?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-89B4FA?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-94E2D5?style=for-the-badge)
-
-### AI / ML
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-FAB387?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-CBA6F7?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-89B4FA?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FAB387?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-A6E3A1?style=for-the-badge)
-
----
-
-## 📊 GitHub Statistics
+## Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SohaKhare&show_icons=true&theme=catppuccin_mocha&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohaKhare&layout=compact&theme=catppuccin_mocha&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SohaKhare&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=11111b" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohaKhare&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=11111b" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SohaKhare&theme=catppuccin-mocha&hide_border=true" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-🔗 Portfolio: https://sohakhare.xyz
-
-💼 LinkedIn: [www.linkedin.com/in/soha-khare](http://www.linkedin.com/in/soha-khare)
-
-📫 Open to collaborations, hackathons, and AI/ML opportunities.
-
----
-
-<p align="center">
-  <img src="https://github.com/SohaKhare/sohakhare/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github.com/SohaKhare/sohakhare/blob/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
