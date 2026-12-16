@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="74" viewBox="0 0 900 74" role="img" aria-label="Connect">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#cba6f7"/><stop offset="1" stop-color="#89b4fa"/></linearGradient>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.k{font-family:'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;fill:#a6e3a1}.h{font-size:32px;font-weight:800;fill:url(#g)}</style></defs>
+<text x="4" y="22" class="k">// say hi</text>
+<text x="4" y="56" class="h">Connect</text>
+<rect x="4" y="66" width="0" height="3" rx="1.5" fill="url(#g)"><animate attributeName="width" from="0" to="80" dur="1s" fill="freeze"/></rect>
+<line x1="100" y1="67.5" x2="896" y2="67.5" stroke="#cdd6f4" stroke-opacity=".12"/>
+</svg>

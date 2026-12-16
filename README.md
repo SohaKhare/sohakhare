@@ -1,40 +1,46 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Soha Khare — AI/ML and full-stack developer" width="100%" />
+  <img src="assets/hero.svg" alt="Soha Khare, AI/ML engineer and full-stack developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://sohakhare.xyz"><img src="https://img.shields.io/badge/portfolio-sohakhare.xyz-cba6f7?style=flat-square&labelColor=11111b" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/soha-khare"><img src="https://img.shields.io/badge/linkedin-soha--khare-89b4fa?style=flat-square&labelColor=11111b" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/open%20to-collabs%20%C2%B7%20hackathons%20%C2%B7%20AI%2FML%20roles-a6e3a1?style=flat-square&labelColor=11111b" alt="Open to collaborations" />
+  <a href="https://sohakhare.xyz"><img src="https://img.shields.io/badge/portfolio-sohakhare.xyz-cba6f7?style=for-the-badge&labelColor=11111b" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/soha-khare"><img src="https://img.shields.io/badge/linkedin-soha--khare-89b4fa?style=for-the-badge&labelColor=11111b" alt="LinkedIn" /></a>
 </p>
 
-> Building intelligent systems and scalable applications that solve real-world problems.
+<img src="assets/h-about.svg" alt="About" width="100%" />
 
-## Focus
+Third-year B.Tech Computer Engineering student building AI-powered products end to end: from ML pipelines and RAG systems to the web apps, WhatsApp bots and voice interfaces people actually use. Right now I'm digging into statistical learning, RAG and agentic AI.
 
-| | |
-|:--|:--|
-| **Now** | Statistical learning, RAG systems, agentic AI |
-| **Build** | End-to-end web apps, from data model to UI |
-| **Study** | Third-year B.Tech, Computer Engineering |
+<img src="assets/about-tiles.svg" alt="Third-year B.Tech Computer Engineering. AI/ML. Full-stack. Exploring statistical learning." width="100%" />
 
-## Toolbox
+<br />
 
-| | |
-|:--|:--|
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-cba6f7?style=flat-square&labelColor=11111b) ![C++](https://img.shields.io/badge/-C++-f5c2e7?style=flat-square&labelColor=11111b) ![JavaScript](https://img.shields.io/badge/-JavaScript-f9e2af?style=flat-square&labelColor=11111b) ![TypeScript](https://img.shields.io/badge/-TypeScript-89b4fa?style=flat-square&labelColor=11111b) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-94e2d5?style=flat-square&labelColor=11111b) ![Next.js](https://img.shields.io/badge/-Next.js-bac2de?style=flat-square&labelColor=11111b) ![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-89dceb?style=flat-square&labelColor=11111b) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/-Node.js-a6e3a1?style=flat-square&labelColor=11111b) ![Express](https://img.shields.io/badge/-Express-f2cdcd?style=flat-square&labelColor=11111b) ![FastAPI](https://img.shields.io/badge/-FastAPI-94e2d5?style=flat-square&labelColor=11111b) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-89b4fa?style=flat-square&labelColor=11111b) ![MongoDB](https://img.shields.io/badge/-MongoDB-a6e3a1?style=flat-square&labelColor=11111b) |
-| **AI / ML** | ![scikit-learn](https://img.shields.io/badge/-scikit--learn-fab387?style=flat-square&labelColor=11111b) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-fab387?style=flat-square&labelColor=11111b) ![XGBoost](https://img.shields.io/badge/-XGBoost-a6e3a1?style=flat-square&labelColor=11111b) ![Pandas](https://img.shields.io/badge/-Pandas-cba6f7?style=flat-square&labelColor=11111b) ![NumPy](https://img.shields.io/badge/-NumPy-89b4fa?style=flat-square&labelColor=11111b) |
+<img src="assets/h-projects.svg" alt="Projects" width="100%" />
 
-## Activity
+<p align="center">
+  <img src="assets/project-noa.svg" alt="Noa: company brain on FalkorDB" width="49%" />
+  <img src="assets/project-copycat.svg" alt="CopyCat: teach AI by showing" width="49%" />
+  <a href="https://github.com/SohaKhare/Bhoomi"><img src="assets/project-bhoomi.svg" alt="Bhoomi: agri-intelligence for farmers" width="49%" /></a>
+  <img src="assets/project-campus-kb.svg" alt="Campus Knowledge Base: RAG for academic PDFs" width="49%" />
+  <img src="assets/project-monthend.svg" alt="MonthEnd: subscription detective" width="49%" />
+  <a href="https://github.com/SohaKhare/monad-quiz-blitz"><img src="assets/project-monad-quiz-blitz.svg" alt="Monad Quiz Blitz: real-time word game" width="49%" /></a>
+</p>
+
+<br />
+
+<img src="assets/h-stack.svg" alt="Toolbox" width="100%" />
+
+<img src="assets/stack.svg" alt="Python, C++, JavaScript, TypeScript, React, Next.js, Nuxt.js, Tailwind, Solidity, Node.js, Express, FastAPI, Flask, PostgreSQL, MongoDB, Supabase, FalkorDB, scikit-learn, TensorFlow, XGBoost, LightGBM, Pandas, NumPy, Gemini API, RAG, agents" width="100%" />
+
+<br />
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=SohaKhare&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=11111b" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohaKhare&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=11111b" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://github.com/SohaKhare/sohakhare/blob/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</p>
+<img src="assets/h-connect.svg" alt="Connect" width="100%" />
+
+Open to collaborations, hackathons and AI/ML opportunities. Portfolio at [sohakhare.xyz](https://sohakhare.xyz), or find me on [LinkedIn](https://www.linkedin.com/in/soha-khare).
+
+<img src="assets/footer.svg" alt="" width="100%" />

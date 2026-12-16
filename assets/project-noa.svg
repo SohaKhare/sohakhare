@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="250" viewBox="0 0 444 250" role="img" aria-label="Noa: Turns team conversations from Discord, Slack, GitHub, Meet and WhatsApp into managed work in one graph per company. Every answer cites its source.">
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#cba6f7"/><stop offset=".5" stop-color="#cba6f7" stop-opacity=".1"/><stop offset="1" stop-color="#cba6f7" stop-opacity=".6"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="gl" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#cba6f7" stop-opacity=".22"/><stop offset="1" stop-color="#cba6f7" stop-opacity="0"/></radialGradient>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.t{font-size:24px;font-weight:800;fill:#cdd6f4}.s{font-size:13px;font-weight:600}.d{font-size:13.5px;fill:#a6adc8}.c{font-size:11.5px;font-weight:600}.f{font-size:10.5px;font-weight:800;fill:#11111b;letter-spacing:1px}.n{font-size:20px;font-weight:800;font-family:'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace}</style>
+</defs>
+<rect x="2" y="2" width="440" height="246" rx="18" fill="#14141f"/>
+<rect x="2" y="2" width="440" height="246" rx="18" fill="url(#gl)"/>
+<rect x="2" y="2" width="440" height="246" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<rect x="28" y="28" width="32" height="4" rx="2" fill="#cba6f7"><animate attributeName="width" values="32;64;32" dur="3s" repeatCount="indefinite"/></rect>
+<text x="28" y="62" class="t">Noa</text>
+<text x="28" y="82" class="s" fill="#cba6f7">Company brain on FalkorDB</text>
+<g transform="translate(340 22)"><rect width="76" height="22" rx="11" fill="#cba6f7"/><text x="38" y="15" text-anchor="middle" class="f">FEATURED</text></g>
+<text x="28" y="104" class="d">Turns team conversations from Discord, Slack,</text><text x="28" y="124" class="d">GitHub, Meet and WhatsApp into managed work in one</text><text x="28" y="144" class="d">graph per company. Every answer cites its source.</text>
+<g transform="translate(28 176)"><rect width="77" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="39" y="15" text-anchor="middle" class="c" fill="#cba6f7">FalkorDB</text></g><g transform="translate(113.2 176)"><rect width="56" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="28" y="15" text-anchor="middle" class="c" fill="#cba6f7">Graph</text></g><g transform="translate(177.7 176)"><rect width="56" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="28" y="15" text-anchor="middle" class="c" fill="#cba6f7">Slack</text></g><g transform="translate(242.2 176)"><rect width="70" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="35" y="15" text-anchor="middle" class="c" fill="#cba6f7">Discord</text></g><g transform="translate(320.5 176)"><rect width="77" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="39" y="15" text-anchor="middle" class="c" fill="#cba6f7">WhatsApp</text></g><g transform="translate(28 204)"><rect width="43" height="22" rx="11" fill="#cba6f7" fill-opacity=".12" stroke="#cba6f7" stroke-opacity=".4"/><text x="21" y="15" text-anchor="middle" class="c" fill="#cba6f7">MCP</text></g>
+</svg>
